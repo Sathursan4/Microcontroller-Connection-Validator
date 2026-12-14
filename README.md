@@ -48,14 +48,17 @@ The backend reads these definitions and applies general validation rules. This m
 
 The Streamlit interface allows users to select a microcontroller, add multiple modules, assign connections, run validation, and save project configurations.
 
-**1. Main application interface**
-![PinGuard Main Interface](assets/pinguard-main.png)
+### 1. Main application interface
 
-**2. Result - Valid**
-![PinGuard Main Interface](assets/pinguard-validresult.png)
+![PinGuard Main Interface](assets/PinGuard-Main.png)
 
-**3. Result - Invalid**
-![PinGuard Main Interface](assets/pinguard-Invalidresult.png)
+### 2. Validation result – Valid
+
+![PinGuard Valid Result](assets/PinGuard-ValidResult.png)
+
+### 3. Validation result – Invalid
+
+![PinGuard Invalid Result](assets/PinGuard-InvalidResult.png)
 
 
 ## 🔩 Supported Hardware
