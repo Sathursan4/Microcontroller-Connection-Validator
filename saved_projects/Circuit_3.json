@@ -1,0 +1,32 @@
+{
+    "name": "Circuit_3",
+    "microcontroller": "arduino_uno_r3",
+    "modules": [
+        {
+            "module": "mpu6050",
+            "name": "Gyro_Sensor",
+            "connections": {
+                "VCC": "3V3",
+                "GND": "GND",
+                "SDA": "A4",
+                "SCL": "A5"
+            },
+            "address_config": {
+                "AD0": "HIGH"
+            }
+        },
+        {
+            "module": "i2c_oled",
+            "name": "OLED_Module",
+            "connections": {
+                "VCC": "5V",
+                "GND": "GND",
+                "SDA": "A4",
+                "SCL": "A5"
+            },
+            "address_config": {
+                "SA0": "LOW"
+            }
+        }
+    ]
+}

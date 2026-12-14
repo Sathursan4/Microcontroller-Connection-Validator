@@ -1,0 +1,381 @@
+{
+    "dht11": {
+        "name": "DHT11 Temperature/Humidity Sensor",
+        "protocol": "digital",
+        "pins": {
+            "VCC": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    3.3,
+                    5.0
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "DATA": {
+                "kind": "signal",
+                "role": "digital_bidir",
+                "required": true
+            }
+        },
+        "supply_voltage": [
+            3.3,
+            5.0
+        ],
+        "logic_voltage": [
+            3.3,
+            5.0
+        ],
+        "sharing": {
+            "DATA": "exclusive"
+        },
+        "notes": "Specifications vary by DHT11 breakout board. Check your module."
+    },
+    "hc_sr04": {
+        "name": "HC-SR04 Ultrasonic Sensor",
+        "protocol": "digital",
+        "pins": {
+            "VCC": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    5.0,
+                    5.0
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "TRIG": {
+                "kind": "signal",
+                "role": "output",
+                "required": true
+            },
+            "ECHO": {
+                "kind": "signal",
+                "role": "input",
+                "required": true
+            }
+        },
+        "supply_voltage": [
+            5.0,
+            5.0
+        ],
+        "logic_voltage": [
+            5.0,
+            5.0
+        ],
+        "sharing": {
+            "TRIG": "exclusive",
+            "ECHO": "exclusive"
+        },
+        "notes": "Standard HC-SR04 ECHO is typically 5V. Use a suitable divider/level shifter with 3.3V MCUs."
+    },
+    "i2c_oled": {
+        "name": "SSD1306 I2C OLED",
+        "protocol": "i2c",
+        "pins": {
+            "VCC": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    3.3,
+                    5.0
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "SDA": {
+                "kind": "signal",
+                "role": "i2c_sda",
+                "required": true
+            },
+            "SCL": {
+                "kind": "signal",
+                "role": "i2c_scl",
+                "required": true
+            },
+            "SA0": {
+                "kind": "configuration",
+                "role": "address_select",
+                "required": false,
+                "options": [
+                    "LOW",
+                    "HIGH"
+                ]
+            }
+        },
+        "supply_voltage": [
+            3.3,
+            5.0
+        ],
+        "logic_voltage": [
+            3.3,
+            5.0
+        ],
+        "i2c_address_default": "0x3C",
+        "address_change_supported": false,
+        "sharing": {
+            "SDA": "i2c",
+            "SCL": "i2c"
+        },
+        "notes": "Many SSD1306 breakout boards use 0x3C; some support 0x3D through an SA0/address-selection solder jumper. Only select the alternate state when the specific breakout board supports and is physically configured for it. Supply and logic-voltage requirements vary by board.",
+        "addressing": {
+            "method": "strap",
+            "default_address": "0x3C",
+            "selection": {
+                "pin": "SA0",
+                "options": {
+                    "LOW": "0x3C",
+                    "HIGH": "0x3D"
+                }
+            }
+        }
+    },
+    "mpu6050": {
+        "name": "MPU6050 IMU Module",
+        "protocol": "i2c",
+        "pins": {
+            "VCC": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    3.3,
+                    5.0
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "SDA": {
+                "kind": "signal",
+                "role": "i2c_sda",
+                "required": true
+            },
+            "SCL": {
+                "kind": "signal",
+                "role": "i2c_scl",
+                "required": true
+            },
+            "INT": {
+                "kind": "signal",
+                "role": "interrupt",
+                "required": false
+            },
+            "AD0": {
+                "kind": "configuration",
+                "role": "address_select",
+                "required": false,
+                "options": [
+                    "LOW",
+                    "HIGH"
+                ]
+            }
+        },
+        "supply_voltage": [
+            3.3,
+            5.0
+        ],
+        "logic_voltage": [
+            3.3,
+            3.3
+        ],
+        "i2c_address_default": "0x68",
+        "address_change_supported": true,
+        "sharing": {
+            "SDA": "i2c",
+            "SCL": "i2c",
+            "INT": "exclusive"
+        },
+        "addressing": {
+            "method": "strap",
+            "default_address": "0x68",
+            "selection": {
+                "pin": "AD0",
+                "options": {
+                    "LOW": "0x68",
+                    "HIGH": "0x69"
+                }
+            }
+        }
+    },
+    "vl53l0x": {
+        "name": "VL53L0X Time-of-Flight Sensor",
+        "protocol": "i2c",
+        "pins": {
+            "VIN": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    2.8,
+                    5.0
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "SDA": {
+                "kind": "signal",
+                "role": "i2c_sda",
+                "required": true
+            },
+            "SCL": {
+                "kind": "signal",
+                "role": "i2c_scl",
+                "required": true
+            },
+            "XSHUT": {
+                "kind": "signal",
+                "role": "control_output",
+                "required": false
+            }
+        },
+        "supply_voltage": [
+            2.8,
+            5.0
+        ],
+        "logic_voltage": [
+            2.8,
+            3.3
+        ],
+        "i2c_address_default": "0x29",
+        "address_change_supported": true,
+        "individual_control_pin": "XSHUT",
+        "sharing": {
+            "SDA": "i2c",
+            "SCL": "i2c",
+            "XSHUT": "exclusive"
+        },
+        "notes": "Address reassignment requires firmware initialization while devices are individually held in shutdown. Each sensor needs a distinct XSHUT control connection when multiple sensors share one I2C bus.",
+        "addressing": {
+            "method": "runtime",
+            "default_address": "0x29",
+            "control_pin": "XSHUT",
+            "requires_unique_control": true,
+            "requires_firmware_reassignment": true
+        }
+    },
+    "ds18b20": {
+        "name": "DS18B20 Temperature Sensor",
+        "protocol": "onewire",
+        "pins": {
+            "VDD": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    3.0,
+                    5.5
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "DQ": {
+                "kind": "signal",
+                "role": "onewire_data",
+                "required": true
+            }
+        },
+        "supply_voltage": [
+            3.0,
+            5.5
+        ],
+        "logic_voltage": [
+            3.0,
+            3.3
+        ],
+        "sharing": {
+            "DQ": "onewire"
+        },
+        "notes": "Multiple devices can share DQ when unique ROM IDs and a suitable pull-up are present."
+    },
+    "led": {
+        "name": "LED (with suitable series resistor)",
+        "protocol": "digital",
+        "pins": {
+            "ANODE": {
+                "kind": "signal",
+                "role": "output",
+                "required": true
+            },
+            "CATHODE": {
+                "kind": "ground",
+                "required": true
+            }
+        },
+        "supply_voltage": [
+            1.8,
+            3.3
+        ],
+        "logic_voltage": [
+            3.3,
+            5.0
+        ],
+        "sharing": {
+            "ANODE": "exclusive"
+        },
+        "notes": "A suitable current-limiting resistor is required. This checker does not calculate resistor values."
+    },
+    "spi_sd_card": {
+        "name": "SPI SD Card Module",
+        "protocol": "spi",
+        "pins": {
+            "VCC": {
+                "kind": "power",
+                "required": true,
+                "voltage": [
+                    3.3,
+                    5.0
+                ]
+            },
+            "GND": {
+                "kind": "ground",
+                "required": true
+            },
+            "SCK": {
+                "kind": "signal",
+                "role": "spi_sck",
+                "required": true
+            },
+            "MOSI": {
+                "kind": "signal",
+                "role": "spi_mosi",
+                "required": true
+            },
+            "MISO": {
+                "kind": "signal",
+                "role": "spi_miso",
+                "required": true
+            },
+            "CS": {
+                "kind": "signal",
+                "role": "output",
+                "required": true
+            }
+        },
+        "supply_voltage": [
+            3.3,
+            5.0
+        ],
+        "logic_voltage": [
+            3.3,
+            5.0
+        ],
+        "sharing": {
+            "SCK": "spi",
+            "MOSI": "spi",
+            "MISO": "spi",
+            "CS": "exclusive"
+        },
+        "notes": "SPI bus lines can be shared when devices use independent CS pins and compatible electrical/timing requirements."
+    }
+}

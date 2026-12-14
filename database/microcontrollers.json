@@ -1,0 +1,592 @@
+{
+    "esp32_devkit_v1": {
+        "name": "ESP32 DevKit V1 (classic ESP32)",
+        "family": "ESP32",
+        "gpio": {
+            "0": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "boot_strap",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "2": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "boot_strap",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "4": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "5": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "boot_strap",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "12": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "boot_strap",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "13": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "14": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "15": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "boot_strap",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "16": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "17": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "18": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_sck",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "19": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "21": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "22": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "i2c_scl",
+                "i2c_sda"
+            ],
+            "23": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_mosi",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "25": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "26": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "27": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "32": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "33": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "touch",
+                "i2c_sda",
+                "i2c_scl"
+            ],
+            "34": [
+                "input",
+                "adc"
+            ],
+            "35": [
+                "input",
+                "adc"
+            ],
+            "36": [
+                "input",
+                "adc"
+            ],
+            "39": [
+                "input",
+                "adc"
+            ]
+        },
+        "power_rails": {
+            "3V3": 3.3,
+            "5V": 5.0,
+            "GND": 0.0
+        },
+        "logic_voltage": 3.3,
+        "notes": "Pin map is for a common classic ESP32 DevKit V1 variant. Verify your exact board revision."
+    },
+    "arduino_uno_r3": {
+        "name": "Arduino Uno R3",
+        "family": "AVR",
+        "gpio": {
+            "2": [
+                "input",
+                "output",
+                "digital"
+            ],
+            "3": [
+                "input",
+                "output",
+                "digital",
+                "pwm"
+            ],
+            "4": [
+                "input",
+                "output",
+                "digital"
+            ],
+            "5": [
+                "input",
+                "output",
+                "digital",
+                "pwm"
+            ],
+            "6": [
+                "input",
+                "output",
+                "digital",
+                "pwm"
+            ],
+            "7": [
+                "input",
+                "output",
+                "digital"
+            ],
+            "8": [
+                "input",
+                "output",
+                "digital"
+            ],
+            "9": [
+                "input",
+                "output",
+                "digital",
+                "pwm"
+            ],
+            "10": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_ss"
+            ],
+            "11": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_mosi"
+            ],
+            "12": [
+                "input",
+                "output",
+                "digital",
+                "spi_miso"
+            ],
+            "13": [
+                "input",
+                "output",
+                "digital",
+                "spi_sck"
+            ],
+            "A0": [
+                "input",
+                "output",
+                "digital",
+                "analog"
+            ],
+            "A1": [
+                "input",
+                "output",
+                "digital",
+                "analog"
+            ],
+            "A2": [
+                "input",
+                "output",
+                "digital",
+                "analog"
+            ],
+            "A3": [
+                "input",
+                "output",
+                "digital",
+                "analog"
+            ],
+            "A4": [
+                "input",
+                "output",
+                "digital",
+                "analog",
+                "i2c_sda"
+            ],
+            "A5": [
+                "input",
+                "output",
+                "digital",
+                "analog",
+                "i2c_scl"
+            ]
+        },
+        "power_rails": {
+            "3V3": 3.3,
+            "5V": 5.0,
+            "GND": 0.0
+        },
+        "logic_voltage": 5.0,
+        "notes": "Arduino Uno R3 uses A4/A5 for I2C. Confirm the exact board and module signal voltage."
+    },
+    "raspberry_pi_pico": {
+        "name": "Raspberry Pi Pico (RP2040)",
+        "family": "RP2040",
+        "gpio": {
+            "0": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+                "i2c_sda"
+
+            ],
+            "1": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_cs",
+
+                "i2c_scl"
+            ],
+            "2": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_sck",
+                "i2c_sda"
+
+            ],
+            "3": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_mosi",
+                "i2c_scl"
+            ],
+            "4": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+                "i2c_sda"
+
+            ],
+            "5": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_cs",
+                "i2c_scl"
+            ],
+            "6": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_sck",
+                "i2c_sda"
+
+            ],
+            "7": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_mosi",
+                "i2c_scl"
+            ],
+            "8": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+                "i2c_sda"
+
+            ],
+            "9": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_cs",
+                "i2c_scl"
+            ],
+            "10": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_sck",
+                "i2c_sda"
+
+            ],
+            "11": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_mosi",
+                "i2c_scl"
+            ],
+            "12": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+                "i2c_sda"
+
+            ],
+            "13": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_cs",
+                "i2c_scl"
+            ],
+            "14": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_sck",
+                "i2c_sda"
+
+            ],
+            "15": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_mosi",
+
+                "i2c_scl"
+            ],
+            "16": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+
+                "i2c_sda"
+
+            ],
+            "17": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_cs",
+
+                "i2c_scl"
+            ],
+            "18": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_sck",
+                "i2c_sda"
+
+            ],
+            "19": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_mosi",
+
+                "i2c_scl"
+            ],
+            "20": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "spi_miso",
+                "i2c_sda"
+
+            ],
+            "21": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+
+                "spi_cs",
+                "i2c_scl"
+            ],
+            "22": [
+                "input",
+                "output",
+                "digital",
+                "spi_sck",
+                "pwm"
+
+
+            ],
+            "26": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "spi_sck",
+                "i2c_sda"
+
+            ],
+            "27": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "spi_mosi",
+                "i2c_scl"
+            ],
+            "28": [
+                "input",
+                "output",
+                "digital",
+                "pwm",
+                "adc",
+                "spi_miso",
+                "i2c_sda"
+
+            ]
+        },
+        "power_rails": {
+            "3V3": 3.3,
+            "VBUS": 5.0,
+            "GND": 0.0
+        },
+        "logic_voltage": 3.3,
+        "notes": "Pico supports flexible peripheral pin mapping. This starter database lists GPIO0-22 and GPIO26-28."
+    }
+}

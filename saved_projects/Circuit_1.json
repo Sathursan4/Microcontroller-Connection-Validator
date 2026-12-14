@@ -1,0 +1,16 @@
+{
+    "name": "Circuit_1",
+    "microcontroller": "esp32_devkit_v1",
+    "modules": [
+        {
+            "module": "dht11",
+            "name": "hum",
+            "connections": {
+                "VCC": "3V3",
+                "GND": "GND",
+                "DATA": "4"
+            },
+            "address_config": {}
+        }
+    ]
+}

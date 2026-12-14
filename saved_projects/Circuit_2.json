@@ -1,0 +1,43 @@
+{
+    "name": "Circuit_2",
+    "microcontroller": "esp32_devkit_v1",
+    "modules": [
+        {
+            "module": "vl53l0x",
+            "name": "Tof_sensor_1",
+            "connections": {
+                "VIN": "3V3",
+                "GND": "GND",
+                "SDA": "21",
+                "SCL": "22",
+                "XSHUT": "26"
+            },
+            "address_config": {},
+            "i2c_address": "0x29"
+        },
+        {
+            "module": "vl53l0x",
+            "name": "Tof_Sensor-2",
+            "connections": {
+                "VIN": "3V3",
+                "GND": "GND",
+                "SDA": "21",
+                "SCL": "22",
+                "XSHUT": "26"
+            },
+            "address_config": {},
+            "i2c_address": "0x29"
+        },
+        {
+            "module": "hc_sr04",
+            "name": "Ultrasonic_Sensor",
+            "connections": {
+                "VCC": "5V",
+                "GND": "GND",
+                "TRIG": "34",
+                "ECHO": "34"
+            },
+            "address_config": {}
+        }
+    ]
+}
